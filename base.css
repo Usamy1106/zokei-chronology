@@ -1,0 +1,95 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 10vh;
+    font-size: 62.5%;
+    font-optical-sizing: auto;
+    line-break: strict;
+    font-feature-settings: "palt";
+    background-color: var(--color-yellow);
+}
+
+img,
+picture {
+    display: block;
+    width: 100%;
+    object-fit: contain;
+}
+
+:root {
+    --number-font: 'Erbar W01 DemiBold';
+    --color-black: #231815;
+    --font-size-Heading-L: clamp(2.8rem, calc(1.4rem + 0.625vw), 5.4rem);
+    --font-size-L: clamp(2.8rem, calc(1.4rem + 0.625vw), 5.4rem);
+    --font-size-R: clamp(1.2rem, calc(0.65rem + 0.625vw), 1.8rem);
+    --font-size-S: clamp(0.8rem, calc(0.48rem + 0.5vw), 1.2rem);
+}
+
+li {
+    list-style: none
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+a,
+span,
+li,
+dt,
+dd {
+    color: var(--color-black);
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-feature-settings: "palt" on;
+    line-break: strict;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
+.pc-content {
+    display: block;
+}
+
+.sp-content {
+    display: none;
+}
+
+
+
+/* タブレット */
+@media only screen and (max-width: 1279px) {
+
+    .pc-content {
+        display: none;
+    }
+
+    .sp-content {
+        display: block;
+    }
+}
+
+/* スマホ（〜767px） */
+@media only screen and (max-width: 767px) {}
+
+@media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
+
+    .pc-content {
+        display: none;
+    }
+
+    .sp-content {
+        display: block;
+    }
+}
