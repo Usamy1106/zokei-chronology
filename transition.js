@@ -25,9 +25,21 @@ function animateLogoToCenter(logoImg, callback) {
     const backgroundPosition = computedStyle.backgroundPosition;
     const backgroundSize = computedStyle.backgroundSize;
 
-    // 目標位置を計算（画面中央、上から47.2svh）
-    const targetX = window.innerWidth / 2;
-    const targetY = window.innerHeight * 0.472; // 47.2svh
+    // 目標位置を計算（画面中央、上から50svh）
+    const targetX = document.documentElement.clientWidth / 2;
+
+    const aspectRatio = window.innerWidth / window.innerHeight;
+    // targetYをif文の外側で宣言
+    let targetY;
+
+    if (aspectRatio <= 9 / 16) {
+        targetY = window.innerHeight * 0.5; // 50svh
+    } else if (window.innerWidth < 1280) {
+        targetY = window.innerHeight * 0.5; // 50svh
+    } else {
+        // それ以外の場合
+        targetY = window.innerHeight * 0.7; // 80svh
+    }
 
     // 移動距離を計算
     const deltaX = targetX - (originalLeft + originalWidth / 2);

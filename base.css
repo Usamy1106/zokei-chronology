@@ -15,6 +15,11 @@ html {
     background-color: var(--color-yellow);
 }
 
+::selection {
+    background-color: rgb(66, 66, 66);
+    color: var(--color-white);
+}
+
 img,
 picture {
     display: block;
@@ -23,12 +28,38 @@ picture {
 }
 
 :root {
+    --jp-font: "Inter", "Noto Sans JP", sans-serif;
     --number-font: 'Erbar W01 DemiBold';
     --color-black: #231815;
-    --font-size-Heading-L: clamp(2.8rem, calc(1.4rem + 0.625vw), 5.4rem);
-    --font-size-L: clamp(2.8rem, calc(1.4rem + 0.625vw), 5.4rem);
-    --font-size-R: clamp(1.2rem, calc(0.65rem + 0.625vw), 1.8rem);
-    --font-size-S: clamp(0.8rem, calc(0.48rem + 0.5vw), 1.2rem);
+    --color-white: #fff;
+    --font-size-L: 40px;
+    --font-size-M: 36px;
+    --font-size-R: 22px;
+}
+
+@media only screen and (max-width: 1279px) {
+
+    :root {
+        --font-size-L: 28px;
+        --font-size-M: 20px;
+        --font-size-R: 18px;
+    }
+}
+
+@media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
+    :root {
+        --font-size-L: 78px;
+        --font-size-M: 44px;
+        --font-size-R: 22px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    :root {
+        --font-size-L: 24px;
+        --font-size-M: 16px;
+        --font-size-R: 12.6px;
+    }
 }
 
 li {
@@ -79,9 +110,6 @@ dd {
         display: block;
     }
 }
-
-/* スマホ（〜767px） */
-@media only screen and (max-width: 767px) {}
 
 @media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
 
