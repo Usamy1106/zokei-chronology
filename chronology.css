@@ -28,7 +28,7 @@ main::before {
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 10svh;
+    height: 10dvh;
     background: linear-gradient(to top, #ffffff80, rgba(255, 255, 255, 0));
 }
 
@@ -39,7 +39,7 @@ main::after {
     top: 0;
     left: 0;
     width: 100%;
-    height: 10svh;
+    height: 10dvh;
     background: linear-gradient(to bottom, #ffffff80, rgba(255, 255, 255, 0));
 }
 
@@ -111,14 +111,14 @@ main::after {
 .chronology-outer__image-container {
     position: relative;
     width: 100%;
-    height: 100svh;
+    height: 100dvh;
     z-index: 0;
 }
 
 .first-img {
     position: absolute;
     top: 4%;
-    width: 60svw;
+    width: 60lvw;
     aspect-ratio: 1.5 / 1;
     overflow: hidden;
     opacity: 0;
@@ -144,20 +144,20 @@ main::after {
     top: 70%;
     left: 50%;
     translate: -50% -50%;
-    width: 36svw;
+    width: 36dvw;
     aspect-ratio: 61.7264 / 57.8339;
 }
 
 @media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
     .first-img {
-        width: 84svw;
+        width: 84lvw;
     }
 }
 
 /*コンテンツ*/
 .chronology-wrapper {
     position: relative;
-    width: 60svw;
+    width: 60dvw;
     margin: 0 auto;
     z-index: 10;
 }
@@ -241,7 +241,7 @@ main::after {
 
 @media only screen and (max-width: 1279px) {
     .chronology-wrapper {
-        margin-top: -22svh;
+        margin-top: -22dvh;
     }
 
     .logo-part {
@@ -256,7 +256,7 @@ main::after {
 
 @media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
     .chronology-wrapper {
-        margin-top: -34svh;
+        margin-top: -34dvh;
         width: 68svw;
     }
 
@@ -272,7 +272,7 @@ main::after {
 
 @media only screen and (max-width: 767px) {
     .chronology-wrapper {
-        margin-top: -34svh;
+        margin-top: -34dvh;
         width: 84svw;
     }
 
