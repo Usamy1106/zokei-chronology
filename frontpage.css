@@ -1,5 +1,20 @@
 @charset "utf-8";
 
+main {
+    opacity: 0;
+    animation: fadeIn 1.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    form {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
 .frontpage-wrapper {
     position: fixed;
     top: 0;
@@ -232,6 +247,25 @@
     }
 }
 
+@media only screen and (max-width: 1279px) {
+    .prompt-finger {
+        display: none;
+    }
+}
+
+@media (max-aspect-ratio: 9 / 16) and (orientation: portrait) {
+    .prompt-finger {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .prompt-finger {
+        display: none;
+    }
+}
+
+
 .zokei-logo.active .zokei-logo__outline,
 .tittle-container.active {
     opacity: 0;
@@ -248,16 +282,17 @@
 
 .timeline-left,
 .timeline-right {
+    display: block;
     position: absolute;
+    z-index: 99;
     font-family: var(--number-font);
     font-size: var(--font-size-M);
     font-weight: 600;
     letter-spacing: 0.2em;
     white-space: nowrap;
     opacity: 0;
-    transition: all 0.4s ease-out;
-    transition-delay: 1.26s;
-
+    transition: opacity 0.8s ease-out, transform 0.36s ease-out;
+    transition-delay: 1.26s, 0s;
 }
 
 .timeline-left {
@@ -289,6 +324,14 @@
     display: block;
     opacity: 1;
 }
+
+.zokei-logo.active .timeline-left:hover,
+.zokei-logo.active .timeline-left:active,
+.zokei-logo.active .timeline-right:hover,
+.zokei-logo.active .timeline-right:active {
+    transform: scale(1.16);
+}
+
 
 /* PCのタッチアニメーション */
 .zokei-logo.active .zokei-logo__line01 {

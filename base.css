@@ -85,7 +85,6 @@ dd {
     font-optical-sizing: auto;
     font-feature-settings: "palt" on;
     line-break: strict;
-    word-break: keep-all;
     overflow-wrap: anywhere;
 }
 
