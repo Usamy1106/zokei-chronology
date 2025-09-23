@@ -193,33 +193,32 @@ main::after {
     align-items: stretch;
     background-color: #e1e1e180;
     font-size: var(--font-size-R);
-    padding: 1.8em;
 }
 
 .chronology-content__images--xl {
     width: 80%;
-    margin: 0 auto;
+    margin: 1.6em auto;
 }
 
 .chronology-content__images--l {
     height: 18svw;
     min-height: 100px;
     font-size: var(--font-size-R);
-    margin: .6em;
+    margin: .8em .6em;
 }
 
 .chronology-content__images--r {
     height: 15.8svw;
     min-height: 100px;
     font-size: var(--font-size-R);
-    margin: .6em;
+    margin: .8em .6em;
 }
 
 .chronology-content__images--s {
     height: 10.8svw;
     min-height: 100px;
     font-size: var(--font-size-R);
-    margin: .6em;
+    margin: .8em .6em;
 }
 
 .logo-image {
